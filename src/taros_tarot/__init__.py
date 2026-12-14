@@ -21,4 +21,4 @@ __all__ = [
     "fetch_daily_card",
     "fetch_card",
 ]
-__version__ = "1.0.0"
+__version__ = "1.0.1"
